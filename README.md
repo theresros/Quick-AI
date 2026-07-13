@@ -10,7 +10,7 @@ Quick AI is a web application that leverages AI technologies to generate images,
 - **AI Text Generation:** Generate text responses or content based on user input.
 - **User Authentication:** Sign up, log in, and manage profiles using **Clerk**.
 - **Cloud Storage:** Store generated content using **Cloudinary**.
-- **Responsive UI:** Built with **React** and styled for desktop and mobile.
+- **Responsive UI:** Built with **React** and styled for desktop and mobile
 
 ---
 
