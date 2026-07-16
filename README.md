@@ -1,6 +1,6 @@
 # Quick AI
 
-Quick AI is a web application that leverages AI technologies to generate images, text, or other content quickly and efficiently. Built with the **PERN stack (PostgreSQL, Express, React, Node.js)**, it integrates AI services like **ClipDrop** and **Google AI Studio** for real-time AI generation.
+Quick AI is a web application that leverages AI technologies to generate images, text, or other content quickly and efficiently. Built with the **PERN stack (PostgreSQL, Express, React, Node.js)**, it integrates AI services like **ClipDrop** and **Google AI Studio** for real-time AI generation
 
 ---
 
